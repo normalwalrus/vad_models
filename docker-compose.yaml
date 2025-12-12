@@ -1,0 +1,30 @@
+services:
+  vad_models:
+      stdin_open: true
+      tty: true
+      container_name: vad_models
+      build:
+        context: .
+        dockerfile: Dockerfile
+        secrets:
+          - hf_token
+          - pico_token
+      deploy:
+        resources:
+          reservations:
+            devices:
+              - driver: nvidia
+                count: 1
+                capabilities: [gpu]
+      volumes:
+        - ./:/opt/app-root
+        - /home/digitalhub/Desktop/data/diarization_benchmarks:/opt/app-root/data
+      secrets:
+        - hf_token
+        - pico_token
+
+secrets:
+  hf_token:
+    file: ./token_hf.txt
+  pico_token:
+    file: ./token_pico.txt

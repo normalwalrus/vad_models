@@ -1,0 +1,5 @@
+pyannote-audio==4.0.3
+numpy==2.3.5
+silero-vad==6.2.0
+
+#pvcobrademo==2.1.0
