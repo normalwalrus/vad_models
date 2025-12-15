@@ -1,3 +1,5 @@
 outputs/*
 token_hf.txt
 token_pico.txt
+test.ipynb
+venv

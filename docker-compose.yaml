@@ -18,7 +18,7 @@ services:
                 capabilities: [gpu]
       volumes:
         - ./:/opt/app-root
-        - /home/digitalhub/Desktop/data/diarization_benchmarks:/opt/app-root/data
+        - /home/digitalhub/Desktop/data/NSC_PART3/200_speakers:/opt/app-root/data
       secrets:
         - hf_token
         - pico_token

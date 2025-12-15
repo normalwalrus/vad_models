@@ -7,12 +7,12 @@ import os
 
 ###################################################################
 
-PATH_TO_WAV_FOLDERPATH = 'data/test'
+PATH_TO_WAV_FOLDERPATH = 'data/NSC_PART3_SPON_DIARISATION/audio'
 PATH_TO_OUTPUT_FOLDERPATH = 'outputs'
 OUTPUT_FORMAT = 'rttm' # Choose between 'rttm' or 'json'
 
 ###################################################################
-def diarise_folder(
+def VAD_folder(
     input_folderpath:str,
     output_folderpath:str,
     model
@@ -53,14 +53,12 @@ def main():
     
     for model in list_of_models:
         
-        diarise_folder(
+        VAD_folder(
             input_folderpath=PATH_TO_WAV_FOLDERPATH,
             output_folderpath=PATH_TO_OUTPUT_FOLDERPATH,
             model=model
         )
         
-    
-
 if __name__ == '__main__':
     
     main()

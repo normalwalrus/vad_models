@@ -54,6 +54,13 @@ main.py will look at the folderpath given and the immediate .wav files in that d
 
 3. The .rttm or .json (your choice) files can be found at where you specified the output folder to be
 
+
+## Extras
+
+for_NSC.py is a very specific use case that uses VAD models to extract speech from the NSC dataset, combine the VAD to get a strict only speech portions and then concat the speech portions into a new audio clip.
+
+For more information, please contact the owner NormalWalrus (Ian) :)
+
 ## Acknowledgements
 
 This repo was created and maintained by the hardworking and death DH employees
